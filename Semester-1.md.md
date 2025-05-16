@@ -2,7 +2,7 @@
 
 ## Subject 1: Computer Organization and Software Systems
 
-- **Session 1:** [Document/Book Title](#)
+- **Session 1:** [./Document/Book Title](#)
 - **Session 2:** [Document/Book Title](#)
 - **Session 3:** [Document/Book Title](#)
 - **Session 4:** [Document/Book Title](#)
