@@ -36,7 +36,6 @@
 [Data Mining_ Concepts and Techniques, 4th Edition by Jiawei Han and others Morgan Kaufmann Publishers 2023.pdf](https://github.com/user-attachments/files/20240410/Data.Mining_.Concepts.and.Techniques.4th.Edition.by.Jiawei.Han.and.others.Morgan.Kaufmann.Publishers.2023.pdf)
 
 
-
 - **Session 1:** [Document/Book Title](#)
 - **Session 2:** [Document/Book Title](#)
 - **Session 3:** [Document/Book Title](#)
