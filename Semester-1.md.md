@@ -1,6 +1,6 @@
 # Semester 1
 
-## Subject 1: Introduction to Data Science
+## Subject 1: Computer Organization and Software Systems
 
 - **Session 1:** [Document/Book Title](#)
 - **Session 2:** [Document/Book Title](#)
@@ -11,7 +11,7 @@
 - **Session 7:** [Document/Book Title](#)
 - **Session 8:** [Document/Book Title](#)
 
-## Subject 2: Statistical Methods
+## Subject 2: Data Structures and Algorithms Design
 
 - **Session 1:** [Document/Book Title](#)
 - **Session 2:** [Document/Book Title](#)
@@ -22,7 +22,7 @@
 - **Session 7:** [Document/Book Title](#)
 - **Session 8:** [Document/Book Title](#)
 
-## Subject 3: Data Engineering
+## Subject 3: Introduction to Data Science
 
 - **Session 1:** [Document/Book Title](#)
 - **Session 2:** [Document/Book Title](#)
@@ -33,7 +33,7 @@
 - **Session 7:** [Document/Book Title](#)
 - **Session 8:** [Document/Book Title](#)
 
-## Subject 4: Machine Learning
+## Subject 4: Mathematical Foundations for Data Science
 
 - **Session 1:** [Document/Book Title](#)
 - **Session 2:** [Document/Book Title](#)
