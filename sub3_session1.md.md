@@ -1,5 +1,7 @@
 # Fundamentals of Data Science
 
+[IDS1.pptx](https://github.com/user-attachments/files/20240742/IDS1.pptx)
+
 ## 1.1 Real World Applications
 - [Real World Applications](./1.2_Real_World_Applications.md)
 
