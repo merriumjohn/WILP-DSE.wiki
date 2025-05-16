@@ -2,8 +2,8 @@
 
 ## Subject 1: Computer Organization and Software Systems
 
-- **Session 1:** [/Document/Book Title] (./sub1_session1.md)
-- **Session 2:** [Document/Book Title](#)
+- **Session 1:** [/Document/Book Title](./sub1_session1.md)
+- **Session 2:** [Document/Book Title](./sub1_session1.md)
 - **Session 3:** [Document/Book Title](#)
 - **Session 4:** [Document/Book Title](#)
 - **Session 5:** [Document/Book Title](#)
