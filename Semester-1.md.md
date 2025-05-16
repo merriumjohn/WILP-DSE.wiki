@@ -37,7 +37,7 @@
 
 
 - **Session 1:** [Fundamentals of Data Science](./sub3_session1.md)
-- **Session 2:** [Document/Book Title](./sub3_session2.md)
+- **Session 2:** [Data Quality and Data Infrastructure ](./sub3_session2.md)
 - **Session 3:** [Document/Book Title](#)
 - **Session 4:** [Document/Book Title](#)
 - **Session 5:** [Document/Book Title](#)
