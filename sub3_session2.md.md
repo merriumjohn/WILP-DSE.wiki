@@ -1,4 +1,5 @@
 # Session 2: Data Quality and Data Infrastructure (2 hrs)
+[IDS2.pptx](https://github.com/user-attachments/files/20240985/IDS2.pptx)
 
 ## 2.1 Types of Data and Datasets
 - Overview of different types of data (structured, unstructured, semi-structured)
